@@ -1,0 +1,10 @@
+use ardra;
+create table info_park1(empolyee_id int primary key,employee_name varchar(50) not null,age int,gender varchar(10),department varchar(30),salary decimal(10,2),joining_date date,email varchar(100)unique);
+desc info_park;
+insert into info_park1 values(101,"shemil",25,"male","IT",35000.00,"2024-01-15","shemil@gmail.com"),(102,"shibila",24,"female","HR",28000.00,"2024-03-10","shibila@gmail.com"),(103,"fuaad",26,"male","finance",42000.00,"2023-06-20","fuaad@gamil.com"),(104,"ziya",23,"female","IT",50000.00,"2022-11-05","ziya@gamil.com"),(105,"anchana",24,"female","MARKETING",32000.00,"2023-08-12","anchana@gamil.com"),(106,"hajira",25,"female","sales",38000.00,"2024-02-25","hajira@gamil.com");
+select * from info_park1;
+insert into info_park1 values(102,"arjun",26,"male","sales",36000.00,"2024-03-21","shemil@gmail.com");
+create table info_park2(empolyee_id int primary key,employee_name varchar(50) not null,age int,gender varchar(10),department varchar(30)default"data analytics",salary decimal(10,2),joining_date date,email varchar(100)unique);
+desc info_park2;
+insert into info_park2(employee_id,employee_name,age,gender,salary,joining_date,email)value(111,"sneha",27,"female",37000,"2024-04-13","sneha@gmail.com");
+drop database ardra;
