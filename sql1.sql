@@ -1,0 +1,18 @@
+create database class;
+use class;
+create table people(id int,name varchar(50),age int,gender varchar(30));
+insert into people values(100,"shibila",21,"female"),(101,"ardra",22,"female"),(103,"pranav",25,"male"),(104,"hajira",23,"female");
+select * from people;
+alter table people rename column name to full_name;
+rename table people to peoples;
+select * from peoples;
+select full_name,age from peoples;
+insert into peoples values(105,"fazil",20,"male"),(106,"labeeb",24,"male");
+select * from peoples;
+select * from peoples where age>19;
+alter table peoples add column marks decimal;
+update peoples set marks=955 where id=106;
+set SQL_SAFE_UPDATES=0;
+select * from sales;
+desc sales;
+alter table sales modify column orderdate date;
